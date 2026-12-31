@@ -1,0 +1,8 @@
+{
+  "name": "works-backend",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.ts"
+  }
+}
